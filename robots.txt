@@ -1,0 +1,12 @@
+# robots.txt for cutfit.net
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /inc/
+Disallow: /private/
+Disallow: /app.php
+Disallow: /account.php
+Disallow: /logout.php
+
+Sitemap: https://cutfit.net/sitemap.xml
