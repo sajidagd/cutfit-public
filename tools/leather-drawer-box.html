@@ -26,8 +26,8 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/cutfit-icon.png">
 <meta name="theme-color" content="#0b63ce">
-<link rel="stylesheet" href="/assets/style.css?v=8d1205f1">
-<link rel="stylesheet" href="/assets/tools.css?v=154d1871">
+<link rel="stylesheet" href="/assets/style.css?v=78c93876">
+<link rel="stylesheet" href="/assets/tools.css?v=371bf307">
 <!-- Google tag (GA4) for cutfit.net: no ads data, analytics only -->
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});gtag('js',new Date());
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;var id=a.id||'',h=a.getAttribute('href')||'',p=location.pathname.replace(/^\/tools\//,'').replace(/\.html$/,'')||'home';
@@ -109,7 +109,7 @@ else if(h.indexOf('/signup.php')===0)gtag('event','begin_signup',{page:p});},tru
     <div class="stage2">
       <div class="tabs" role="tablist"><button class="tab on" data-v="3d" role="tab">3D preview</button><button class="tab" data-v="plan" role="tab">Wood plan</button><button class="tab" data-v="lplan" role="tab" data-leatherpat>Leather pattern</button></div>
       <div class="pane" id="pane3d">
-        <div id="bx_3d"><div class="loading3d">Loading 3D preview…</div></div>
+        <div id="bx_3d" class="ph3d" style="background-image:url(/assets/cards/leather-drawer-box.webp)"><div class="loading3d">Loading 3D preview…</div></div>
         <div class="tb">
           <select id="bx_lmat" aria-label="Leather"><option value="tan">Tan leather</option><option value="brown">Brown leather</option><option value="black">Black leather</option><option value="red">Red leather</option><option value="navy">Navy leather</option><option value="green">Green leather</option><option value="photo">My leather photo…</option></select><label class="tbtn up" id="bx_upl">Upload photo<input type="file" id="bx_lfile" accept="image/*" hidden></label><span class="tsize" id="bx_lsz" hidden>Grain size <input type="range" id="bx_lsize" min="30" max="400" value="120"></span><select id="bx_mat" aria-label="Wood inside" title="Wood"><option value="plywood">Plywood inside</option><option value="mdf">MDF inside</option></select>
           <button class="tbtn" id="bx_lid3d" hidden>Open lid</button>
